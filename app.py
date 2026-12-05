@@ -5,7 +5,7 @@ import numpy as np
 st.set_page_config(page_title='Nassau | Factory optimization',layout='wide')
 @st.cache_data
 def load(name):
-    return pd.read_csv(Path(__file__).parent/'data'/f'{name}.csv')
+   return pd.read_csv(Path(__file__).parent/f'{name}.csv')
 a=load('aggregated'); rec=load('final_recommendations'); factories=load('factory_coordinates').Factory.tolist(); rates=load('simulation_assumptions').set_index('Metric').Value
 q=np.array([rates['P10 Cost Rate'],rates['P50 Cost Rate'],rates['P90 Cost Rate']]); assumptions=load('shipping_assumptions').set_index('Ship Mode'); mid=assumptions.mean(axis=1)
 st.title('Nassau Candy | Factory optimization')
