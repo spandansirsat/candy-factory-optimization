@@ -1,0 +1,3 @@
+Scenario,Worst Case ($),P10 Savings ($),P50 Savings ($),P90 Savings ($),Best Case ($),Probability of Loss (%),Probability of Positive Savings (%)
+Product-Level Optimization,4981.704037120677,9472.922757274771,14928.17477838964,20394.224090727137,24908.520185603382,0.0,100.0
+Customer-Level Optimization,12134.349184920815,23073.98265373316,36361.79188982996,49675.90098255621,60671.74592460407,0.0,100.0

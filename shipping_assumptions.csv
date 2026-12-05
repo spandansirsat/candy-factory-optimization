@@ -1,0 +1,5 @@
+Ship Mode,Minimum Processing Days,Maximum Processing Days
+Same Day,0,0
+First Class,1,2
+Second Class,2,4
+Standard Class,4,7
